@@ -1,0 +1,8 @@
+{
+  "name": "SSO Timetable",
+  "description": "Institutional SSO mobile application for faculty teaching timetable management, historical conflict-aware AI scheduling recommendations, workload balancing, and natural-language chatbot control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

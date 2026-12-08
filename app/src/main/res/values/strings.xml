@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SSO Timetable</string>
+    <string name="sso_portal_title">Institutional SSO Portal</string>
+    <string name="sso_portal_subtitle">Sign in with your university SSO account to view, manage, and auto-update teaching timetables.</string>
+    <string name="sso_notice_local">Local directory SSO active. Switch accounts anytime from the top bar.</string>
+    <string name="ai_firebase_notice">Local Mode: Add GEMINI_API_KEY in AI Studio Secrets for live Gemini responses.</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="action_auto_update">Auto-Update</string>
+    <string name="action_add_session">Add Class</string>
+    <string name="action_sign_out">Sign Out</string>
+</resources>
